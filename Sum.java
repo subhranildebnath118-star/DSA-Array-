@@ -1,3 +1,4 @@
+//print all the element of the array and take input of the element of that array
 import java.util.Scanner;
 
 public class Sum {
